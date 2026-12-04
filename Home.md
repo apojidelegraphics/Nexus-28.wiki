@@ -2,7 +2,7 @@
 
 **Nexus '28** is an AI assistant from **Apoji Delegraphics**. It started as a website and now runs on your Mac and Windows PC, your phone, and the web, with a team of agents that know each other by name.
 
-> **Latest version: 4.8.4** · [Download](https://github.com/apojidelegraphics/Nexus-28/releases/latest) · [What's new](https://apojidelegraphics.github.io/Nexus-28/whats-new/) · [Apoji News](https://apojidelegraphics.github.io/Nexus-28/news/)
+> **Latest version: 4.8.4** · [Download](https://github.com/apojidelegraphics/Nexus-28/releases/latest) · [What's new](https://apojidelegraphics.github.io/Nexus-28/whats-new/) · [Apoji News](https://apojidelegraphics.github.io/Nexus-28/news/) · [User guide](https://apojidelegraphics.github.io/Nexus-28/guide/)
 
 ---
 
@@ -54,8 +54,7 @@ See every feature in **[[Features]]**.
 - **[[Release History]]**: every version and what changed
 - **[[For Developers]]**: building Nexus, running the tests, the release process
 
-Found a bug or have an idea? [Open an issue](https://github.com/apojidelegraphics/Nexus-28/issues), or use **Settings → Feedback** in the app.
+Found a bug or have an idea? [Open an issue](https://github.com/apojidelegraphics/Nexus-28/issues), or use **Settings → General → Feedback** in the app.
 
 ---
-
-<sub>Nexus '28 · Apoji Delegraphics · This wiki is updated with every release.</sub>
+<sub>Nexus '28 4.8.4 · Apoji Delegraphics · This page is made from the app itself and updated with every release.</sub>

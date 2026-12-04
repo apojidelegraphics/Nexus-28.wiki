@@ -1,0 +1,832 @@
+# Release History
+
+Every version of Nexus '28, newest first (71 releases). Downloads for each are on the [releases page](https://github.com/apojidelegraphics/Nexus-28/releases).
+
+**Jump to:** [4.8](#nexus-28-48) · [4.7](#nexus-28-47) · [4.6](#nexus-28-46) · [4.5](#nexus-28-45) · [4.4](#nexus-28-44) · [4.3](#nexus-28-43) · [4.2](#nexus-28-42) · [4.1](#nexus-28-41) · [4.0](#nexus-28-40) · [3.13](#nexus-28-313) · [3.12](#nexus-28-312) · [3.11](#nexus-28-311) · [3.10](#nexus-28-310) · [3.9](#nexus-28-39) · [3.8](#nexus-28-38) · [3.7](#nexus-28-37) · [3.6](#nexus-28-36) · [3.5](#nexus-28-35) · [3.4](#nexus-28-34) · [3.3](#nexus-28-33) · [3.2](#nexus-28-32) · [3.1](#nexus-28-31) · [3.0](#nexus-28-30) · [2.10](#nexus-28-210) · [2.9](#nexus-28-29) · [2.8](#nexus-28-28) · [2.7](#nexus-28-27) · [2.6](#nexus-28-26) · [2.5](#nexus-28-25) · [2.4](#nexus-28-24) · [2.3](#nexus-28-23) · [2.2](#nexus-28-22) · [2.1](#nexus-28-21) · [2.0](#nexus-28-20) · [1.9](#nexus-28-19) · [1.8](#nexus-28-18) · [1.7](#nexus-28-17) · [1.6](#nexus-28-16) · [1.5](#nexus-28-15) · [1.4](#nexus-28-14) · [1.0](#nexus-28-10)
+
+## Nexus '28 4.8
+
+### 4.8.4 · 2026-12-04
+**A Morning Brief worth reading, just say the name, and drag your Command Center around**
+
+- The Morning Brief has a lot more in it: today's schedule as a timeline (your calendar and Nexus reminders together), this week's goals as a checklist, real headlines with links (from a news feed, plus your topics), what's new on Apoji News, and quick next steps you can tap.
+- On your phone, the brief in N28C lists today's headlines and Apoji News as links you can tap.
+- Test Run has a short and sweet daily brief: a Today card with the weather for your city, the newest Apoji News story and Nexus update, and a Brief me button for a 30-second rundown of today's top headlines.
+- Just say the name: with "Hey …" or just the name picked in Settings → Voice, "Paragon, open Notes" or "Flash, what's 18% of 60?" works when the name starts what you say. Lyte and Solis still need "Hey" because they're often heard as "light" and "solace".
+- Drag any Command Center panel by its title and drop it on the left, right or bottom: a gap opens where it'll snap in.
+- The Command Center explains itself the first time it opens (press ? any time to see it again).
+- When Nexus can't see your screen after an update, it tells you why and offers Fix it, which resets the permission macOS stopped trusting. It also tries the Mac's own screenshot tool before giving up.
+- Nexus Updates in News loads again in the installed app.
+- Apoji News: highlights and notes work across bold words, links and paragraphs (they didn't on the newest article), hovering a highlight shows its note, and the older articles show their picture at the top and in the list like the new ones.
+- Easier to use: clearer focus rings for keyboard users, labels for screen readers on the icon buttons, and N28C's orb works with the keyboard too.
+
+### 4.8.3 · 2026-12-03
+**Hey Paragon, pause Nexus mid-sentence, and talk to the orb on your phone**
+
+- Say "Hey Paragon", "Hey Lyte", "Hey Flash", "Hey Neodela" or "Hey Solis" (and your own agents' names) and Nexus wakes up already talking to that agent. Turn it off in Settings → Voice.
+- Pause Nexus while it talks and pick up where it stopped, or stop it: a small bar shows up in the chat window while it speaks, the Command Center has Pause and Stop (or press P), and Alt+Shift+P works from anywhere.
+- In N28C's Command Center, tap the orb to talk: it listens, answers out loud and listens again (say "bye" to stop).
+- Swipe up on the orb in N28C's Command Center to open the chat on your computer.
+- N28C's Command Center updates every 15 seconds while it's open (it was every 2 minutes).
+- N28C's Command Center panels line up two to a row with no gaps on iPad and iPhone, and the music buttons show up again.
+- The Command Center's ambient screen keeps the orb in the middle instead of pushing it up under the notch.
+
+### 4.8.2 · 2026-12-03
+**Talk to the Command Center like Hey Nexus, a phone Command Center you can use, and a tidier menu**
+
+- Hey Nexus in the Command Center works like a real conversation: after it answers, it listens for your next question (say "that's all" or "bye" to stop, or just say nothing), and you can talk over it while it speaks.
+- The Command Center's LAYOUT button is now SETTINGS: everything from Settings → General → Command Center is in there too (look, screen, voice, effects), plus every panel with Left, Bottom and Right, and what your phone shows.
+- Spacing is back the way it was on the sides, the bottom panels are their normal height (Apoji News no longer takes up half the screen), and long answers stay in the middle instead of running over the bottom panels.
+- N28C's Command Center does things now: check off goals, finish or snooze reminders, stop or start Agent Tasks, end a mission, play and skip music, jump to your due cards or reply. It warns you when your computer's battery is low, it's running hot or memory is nearly full.
+- Pick which panels your phone shows, and in what order, from the Command Center's Settings on your computer.
+- N28C uses the same agent you're using on your computer while it's on. When your computer is off, it keeps the last one it had. Picking a different one on your phone sticks until you switch on your computer.
+- Orb style and signature orbs moved to the Cirkts shop, next to the orb skins.
+- The menu (☰) is grouped and searchable: Agents at work, Your day, Learn, Create, People and news, and Big screen and fun. Start typing to find something, Enter opens it.
+- Windows: Settings can be moved by its title bar again while the shop's "Make your own" editor is open.
+
+### 4.8.1 · 2026-12-03
+**Hey Nexus in the Command Center, a fuller Command Center on your phone, and a stability pass**
+
+- The Command Center listens for "Hey Nexus" the whole time it's open, even if Hey Nexus is off in Settings. Say "Hey Nexus" and ask, or say it all in one go ("Hey Nexus, what's next today?"). It answers out loud there, and the usual Quick Ask orb stays out of the way. Space works too, and the keyboard button (or just typing) shows the text box.
+- The Command Center's panels now fill the screen instead of leaving big gaps, the CPU graph uses the whole panel, and the layout bar sits at the top where it doesn't cover anything.
+- Changing the look (solid or see-through) or the screen in the layout bar no longer breaks the Command Center: it reopens cleanly, covering the whole screen. The chat window hides while it's open and comes back after, and see-through blurs what's behind it.
+- The System panel shows your CPU temperature (or the Mac's thermal state when it can't read the sensors).
+- N28C's ◉ button is now a full Command Center on your phone: your computer's CPU, memory, battery and temperature, the weather, what's next with a countdown, this week's goals, your streak and Cirkts, Agent Tasks, the mission, what's playing and the chat.
+- N28C stops saying your computer is offline when it isn't: the computer tells your phone right away when it wakes up or gets back online, tries again if a check-in fails, and the phone waits 5 minutes (not 3) before calling it offline.
+- Chat sync no longer fails every hour with "JWT expired": Nexus refreshes your sign-in first, and tries once more if the server says it ran out.
+- Less busywork in the background: Continue on another computer checks less often after a failure (and not at all while you're offline), the highlight orb stops retrying every minute when Accessibility is off, and desktop widgets no longer get rearranged every time the menu bar or Dock changes.
+
+### 4.8.0 · 2026-12-03
+**Command Center: Nexus goes fullscreen, and the orb gets a lot more detailed**
+
+- Command Center: a fullscreen screen with a big orb in the middle and live panels around it. Time and weather, your computer's CPU, memory, battery and network, calendar and reminders with countdowns, goals and study, Agent Tasks and Hand-off, missions as a live flowchart, music, Nexus at Home and an Apoji News ticker.
+- Open it from ☰ → Command Center, Alt+Shift+C, or just say "go fullscreen". Type or talk at the bottom; answers show up as cards around the orb that you can pin or dismiss. Esc (or "exit fullscreen") leaves.
+- It boots up with a short sequence and a spoken hello, plays small synthesized sounds, shows a scanning sweep while an agent looks at your screen, reads files or searches the web, and fades to a calm orb-and-clock screen when you've been idle.
+- Move panels left, right or to the bottom, hide the ones you don't want (press L), and pick a solid or see-through look and which screen it opens on.
+- The orb is much more detailed: tick rings, a counter-turning ring, segments that light up while it thinks, orbiting particles with trails, speaking waves, listening pulses, a red flicker when something fails, and the agent's name around the ring. Prefer the simple one? Settings → General → Orb → Classic.
+- Eight new orb skins in the Cirkts shop: Halo, Sonar, Gyroscope, Holo Globe, Neural, Arc Reactor, Storm and Singularity.
+- Signature orbs: turn them on and each agent wears its own look for free. Solis → Solar, Neodela → Nebula, Flash → Storm, Lyte → Halo, Paragon → Arc Reactor.
+- N28C has a Mission display (◉ in the header): the big orb, your computer's Agent Tasks and the chat, fullscreen on your phone, and it keeps the screen on.
+- The guide has the new Terminal commands for hiding the blue App Control icon on macOS 27.3 beta 3.
+- Orbs stop drawing while their window is hidden, which saves a little battery.
+
+## Nexus '28 4.7
+
+### 4.7.0 · 2026-12-03
+**Apoji News accounts, a new News in Nexus, and a big stability update**
+
+- Apoji News (no more underscore) has accounts: sign in with your Nexus account and your saved posts, highlights, notes and reading progress follow you to every browser and into Nexus.
+- On Apoji News you can react to posts, comment with your Nexus name and picture, follow topics, and see your account page with your profile, stats and reading history. Signed in, Gladius answers 110 questions a day instead of 55.
+- News in Nexus (☰ → News) is redone in the app's theme: a front page, Stories, Updates, your Saved posts and Following, and a reader with reactions, Save and "Ask an agent about it".
+- Follow a topic and Nexus tells you when something new is posted there.
+- Plans work the way the store says: Standard and Plus make Lyte and Flash unlimited, with 40 or 60 Neodela and classic-model chats. Paused orders, gifts that haven't been claimed yet and expired orders don't count until they're active again.
+- Crash reports: when something breaks, Nexus tells the Apoji Team what went wrong (never your chats, keys or files). Switch it off in Settings → General.
+- Settings search finds the Nexus Terminal, Agent Tasks and News too, and its clear button matches your theme instead of a blue ✕.
+- When you're offline, Nexus says so plainly instead of spinning. The Nexus Terminal opens where you left it.
+- Ask about the blue icon macOS 27.3 adds to the menu bar and Nexus explains it and how to hide it.
+- The demo page has Solis: it paints a picture from whatever you describe and walks you through all its features.
+
+## Nexus '28 4.6
+
+### 4.6.1 · 2026-12-02
+**A new look for Apoji_News**
+
+- Apoji_News has a new look that matches Nexus '28: a front page with the featured story, the latest Nexus update and the newest stories, then a full-width reader for each post.
+- Stories, Updates and Saved tabs at the top, search from anywhere (press /), and a Nexus '28 changelog on the front page.
+- Pictures in the older stories show up where they belong again, and posts without a picture get their own Nexus-style cover.
+- Gladius o28 opens in a side panel, with quick asks and a chat box, on phones too.
+- Notes, highlights, saving with groups and text size were redone to be easier to use.
+
+### 4.6.0 · 2026-12-02
+**Apoji_News is back, with What's New inside it, and Windows fixes**
+
+- Apoji_News is back at Nexus-28/news/: articles from the Apoji Team and every Nexus '28 update on one timeline, with search, filters, bookmarks and groups, highlights with notes, reading progress and RSS. What's New lives there now.
+- Gladius o28 is back on Apoji_News: ask about the post you're reading or the whole archive (Summarize, Key Points, Explain, Chronos Tacticus, Legio Archivum, Senatus Sapiens). Free, 55 questions a day.
+- News inside Nexus: ☰ → News shows the newest posts, the What's New pop-up links to a version's full story, and agents can read the latest news when you ask.
+- Agents know the whole crew better: ask one about another ("who is Lyte?") and it answers instead of guessing.
+- Windows: closing Nexus from the taskbar preview no longer crashes it when you open it again, opening it again from its icon after closing it works, and the window stays above the taskbar.
+- Settings: you can move the window by its header again on Windows, and closing Settings no longer hides Nexus.
+- See-through: the message box stays readable over busy windows behind Nexus.
+- Fixed: the Hand-off Delegation bar in Agent Tasks no longer stretches with big gaps, and the automatic backup switch in Settings → Home lines up with its label.
+
+## Nexus '28 4.5
+
+### 4.5.0 · 2026-12-01
+**Nexus at Home: a home server, always-on agents, backups, a family hub and Hand-off Delegation**
+
+- Home Server: make one Mac or PC (or a NAS, with node server/index.js) the home server. Your other computers pair with a 6-digit code, and your chats and Spaces live on it (Settings → Home).
+- Shared models: the home server shares its Ollama and LM Studio models with every computer. Pick Home Server (shared models) for an agent; if the server is off, Nexus uses this computer's own models.
+- Always-on agents keep working on the home server while your other computers sleep: every day at a time, every few minutes, when a folder changes, or from a webhook. They only use your own keys or local models, never the Nexus keys.
+- Backups to the home server and/or a folder like Dropbox, iCloud Drive or Google Drive, on a schedule and encrypted with your backup password. Restore one chat or everything.
+- Family hub: shared calendar, lists, chores, notes and announcements on the home server, a family screen for a spare tablet, and parent controls (which agents, minutes a day, kid-safe answers).
+- Home Supabase: sync your chats through your own supabase.com project with the SQL we include (supabase/home-supabase.sql). No Docker.
+- Smart home (high beta): connect Home Assistant and agents can see and control your devices. Locks, garage doors and alarms always ask first.
+- Nexus '28 for Safari: ask about a page, summarize it, send a selection, or save it to a Space (safari/README.md to build it).
+- Hand-off Delegation (Agent Tasks → Hand-off): when a task finishes, the next one starts on its own with a random agent and length. On N28C too.
+- N28C's Agent Tasks panel is redesigned: agent chips, a clean time picker, smaller cards that show how long a task really took, and Clear finished.
+- Nexus Terminal follows your app theme, has styled scrollbars, and can scan and open ports, crack, trace, bypass firewalls, decrypt, run matrix rain and a system monitor (all pretend). Auto does it all on its own. Type /help.
+- The Apoji Team can place classic models anywhere in the agent menu.
+
+## Nexus '28 4.4
+
+### 4.4.4 · 2026-12-01
+**Agents that know each other, Agent Tasks from your phone, and a better voice**
+
+- Agents know the rest of the crew: each one knows who else is in Nexus, what they're good at and which plan they're on, and will point you to a better fit by name.
+- Agent Tasks from N28C: see what's running on your computer with live progress, stop a task, or start new ones (who does it, how long, how many).
+- Each agent works at its own pace: Flash finishes way early, Lyte is in the middle, and Neodela takes almost all the time it's given.
+- Text to Speech sounds more natural: emoji, symbols, tables and code are read the way a person would say them, long replies play in pieces so they start quickly and don't cut off, and two replies can no longer talk over each other.
+- New: Hacker Typer, a just-for-fun terminal in its own window (☰ → Hacker Typer or ⌘K). Mash keys to hack in.
+- New connector: Claude Code (Settings → Connectors), which lends Paragon and Solis Claude Code's file and command tools.
+- The Apoji Team can change the order of the agents in Nexus's menu from Apoji Admin.
+- Windows: the chat window has minimize and maximize buttons, and windows use Windows' own rounded corners and see-through effect (no more white corners or a grey window).
+- N28C keeps both your computers under Your computers, even when one is offline.
+- Fixed: Regenerate replaces the answer while the new one is written, instead of adding it underneath.
+- Fixed: Agent Task notifications no longer say failed when a task succeeded.
+- Fixed: Your reports only shows your own reports, the What's New box no longer overflows, an empty gold bar no longer shows in Feedback, and the Do Not Disturb dot stays round.
+
+### 4.4.3 · 2026-11-29
+**Agent Tasks get their own window, and widgets that stay where you put them**
+
+- Agent Tasks have their own window, like the mind map (☰ → Agent Tasks or ⌘K). Several can run at once, and they keep running when the window is closed or Nexus restarts.
+- Pick who does a task: put an agent's name in the command, like Nex—plexiagent{lentintity_findNeodela}\sudo.cloudgather.TASK[00:05:00]. {lentintity_findAgent} still uses the agent you're on.
+- Just ask: "Hey Nexus, start a task for 5 minutes" or "run 3 tasks for 10 minutes with Neodela". Agents can start them too, and the window has a New task button.
+- If your plan uses a Local connection, Nexus keeps all your data in one folder on your computer (Documents/Nexus 28 Data, or one you choose in Settings → Subscription), and chat sync stays off.
+- Fixed: desktop widgets no longer move on their own. Changing a frame or a longer song name only changes a widget's height: the widgets under it slide down and come back, and nothing is saved unless you drag it.
+
+### 4.4.2 · 2026-11-29
+**Agent looks from the Apoji Team, and Solis pictures on your plan**
+
+- The Apoji Team can now change each agent's color, gradient and tagline (and the classic models' too) from Apoji Admin. Nexus on Mac, Windows and N28C, and Test Run, follow within a minute or two.
+- Solis can make pictures on the Nexus key with a Pro or Max plan, using the picture model the Apoji Team picks. Your own OpenRouter key still works too.
+
+### 4.4.1 · 2026-11-29
+**Solis above Paragon, and widgets that stay put**
+
+- Solis sits above Paragon in the agent menu on Mac, Windows and N28C.
+- The Apoji Team can now change an agent's tier, free chats, who sees it and its BETA label from Apoji Admin. Nexus and Test Run follow it within a minute or two.
+- Fixed: desktop widgets no longer creep up and down by themselves. The new frames' moving pieces were being counted as part of the widget's height, so every refresh measured a slightly different size.
+- Fixed in N28C: the Phone-only line on the chat screen repeated itself when you switched to Phone. Now it shows once.
+- Fixed in N28C: Cite this book shows its book icon again.
+- Fixed: the Petals frame no longer shows a stray line next to your picture (two frame animations shared a name).
+- Fixed in Windows: the Profile page's section bar follows your theme instead of always being green.
+
+### 4.4.0 · 2026-11-27
+**Meet Nexus '28 Solis, and widget frames for every frame**
+
+- New model: Nexus '28 Solis, the creative and worldbuilding intelligence (Aether-Neodela architecture, Quouk .3o-S on LentOS '28 Horizon). Gold all over. It's an agent like Paragon (it can use tools and your connectors) and sits on the same Ultra tier: it runs on the Nexus key with Pro and Max plans (sharing Paragon's tasks a day) or on your own key, never on the free key. Its own features: ImagineEngine, LuminaCanvas, ResonanceCore and StoryLattice.
+- LuminaRender: Solis makes finished pictures (concept art, scenes, characters, logos) in 16:9, 21:9, 1:1, 4:3 or 9:16, up to 4K, and can keep a character or style the same with reference pictures. Each picture shows in the chat with Download and its details. It runs on your own OpenRouter key (Settings → Models & keys), because picture models aren't free.
+- StoryLattice: Solis keeps your project's notes on the chat (title, look, palette, characters, world rules and the pictures made so far) and uses them every turn. Open the StoryLattice panel at the top of the chat to read or edit them.
+- Widget frames: every picture frame now has a matching widget frame, drawn the same way: Neon ring, Halo, Circuit, Flame, Orbit, Glitch, Prism, Gold ring, Frost, Petals, Heartbeat, Shadow, Galaxy, Chroma, Storm, Overgrowth, Event horizon, Hex shield, 8-bit and Aurora. The limited ones (Harvest wreath, Snow globe, Frostfire, Sweetheart) are only in the shop during their month, and First Frost and Winter Lights come with finishing their events.
+- The old widget themes Solid, Minimal, Paper, Sunset glass and Terminal left the shop, and anyone who bought one got their Cirkts back. Widget frames are picked in the Cirkts shop now (they're no longer on the General page).
+- No emojis anywhere in the app: anything that had one shows an icon instead, or nothing. Notifications, phone notifications and the chats Nexus makes have none either. Your own messages and the answers are left as they are.
+
+## Nexus '28 4.3
+
+### 4.3.2 · 2026-11-27
+**Widget frames like profile frames, and a new N28C home**
+
+- Widget frames are built like profile frames now: a glow behind, the frame itself and its own pieces. Solid has rivets, Minimal has a light that runs along its rail, Paper is an instant photo with two strips of tape, Neon edge has two flickering tubes, Sunset glass has a sun rising over the top, Terminal has a blinking cursor, and Aurora's rainbow ring turns with a light sweeping across.
+- N28C: "Ask Nexus anything" is back at the top of the Chat tab, with today's things in one row under it (Focus timer, streak, cards due, quests, reminders, goals, the Morning brief and Jot). Swipe it sideways.
+- N28C: a Focus timer section above Remote control with big, light-colored numbers that are easy to read, a Stop button, and 15, 25 or 50 minute starts.
+- N28C: the Remote control buttons are back in three columns (Focus 25, Stop Focus, Lock, Back, Play/Pause, Skip), with the new icons.
+
+### 4.3.1 · 2026-11-27
+**Widget frames, The Creator, and a cleaner N28C**
+
+- New achievement: The Creator. Only the person who made Nexus can get it.
+- N28C: your Focus timer shows on the Chat tab and in Remote control, counting down, with a Stop button.
+- N28C: the Today card, Spaces and the report card are redone: smaller, tidier, and no more card inside a card. Only your own Spaces show (not Routines, Missions or Phone).
+- N28C: weekly goals no longer flip back and forth after you tap them, and the You tab doesn't jump around while it refreshes.
+- N28C: remote control buttons use the app's icons, show what's playing, and say what happened ("Paused Spotify", "Skipped to …").
+- Media controls work with anything playing on your Mac (a browser tab, Podcasts, VLC…), not only Apple Music and Spotify. Now playing also sees YouTube, SoundCloud and other media tabs in Safari, Chrome, Arc, Edge and Brave.
+- Widget themes are now widget frames: Neon edge glows, Aurora's ring moves, Terminal has corner brackets, Paper has tape, and more.
+- Fixed: the widget frame buttons were greyed out for admins with everything unlocked.
+- The chat window remembers its size and where you left it.
+- Fixed: the Seasonal events window had no backdrop the first time you opened it, so it looked like it was behind the app.
+- Ask Nexus boxes on your own site now answer (the server part is live). If something goes wrong they say so clearly instead of "Failed to fetch".
+- The weekly report card follows your theme color.
+
+### 4.3.0 · 2026-11-26
+**Your phone on its own, classes and Ask Nexus for your site**
+
+- N28C: phone-only answers. When your computer is off (or you pick Phone), your phone answers by itself with the free Nexus models, photos too. They still count toward your quests and streak.
+- N28C: offline mode. Your chats, open chats, Jots & Docs and status stay on the phone; questions and jots you send offline go out when you're back.
+- N28C: camera modes (the sparkle button next to the camera): Solve this, Cite this book and What is this?
+- N28C: a Today card on the Chat tab with your streak, cards due, quests, today's reminders, goals and the Morning Brief.
+- N28C: Streak saver. If your streak would end tonight you get a notification; one tap opens 3 quick flashcards.
+- N28C: place reminders (“when I get to school, remind me…”), checked while N28C is open.
+- N28C: haptics and sounds (You → Haptics & sounds).
+- N28C: Friends feed with reactions: achievements, all-quests days, streaks, event rewards and gifts from your friends.
+- N28C: a notification when someone looks at your profile.
+- N28C: remote control. Start or stop Focus, play/pause/skip music, lock your computer, run a routine and take a screen peek (turn these on in Settings → Phone).
+- N28C: live mission view, with Approve and Deny for anything a mission or routine needs your OK for.
+- N28C: Jots & Docs. Read your docs and jots on your phone (even offline) and jot from anywhere.
+- Live Spaces: pick a Space to see its deadline, decks to review, coming-up reminders and recent chats at a glance (also in N28C → Chats).
+- Weekly report card: your week graded (consistency, curiosity, study, Focus, quests, streak) with a tip. ⌘K → Weekly report card, save it as an image, or see it in N28C → You.
+- Classes: teachers make a class with a join code and share decks; students join and study; the teacher sees each student's progress (never their chats). In the app, N28C and Test Run.
+- Developers (new Settings tab, also in Test Run): make an “Ask Nexus” box or floating chat button for your own website. Pick the agent, web search, rules (like “don't give answers directly”) and what it's helping with, and copy the code.
+- Pin up to 3 achievements to your profile card (Stats, N28C → You, or Test Run → Profile & shop).
+- Widget layouts: save your widget setup per monitor arrangement; Nexus switches to it when you plug in or unplug a screen.
+- Widget themes in the Cirkts shop: Frosted, Solid, Minimal, Paper, Neon edge, Sunset, Terminal and Aurora.
+- Jots everywhere: ⌥⇧J / Alt+Shift+J opens a tiny jot box over any app, plus Jot a Note… in the menu bar, a Jot button on the highlight orb, and agents can read and add jots.
+- Gift a cosmetic: buy something in the shop for a friend (Gift mode in Profile → Cirkts shop).
+- Seasonal events: First Frost (now through Dec 10) and Winter Lights (Dec 14 to 31). Finish the four quests to earn a limited frame. ⌘K → Seasonal events.
+- Test Run: frames in the shop show their full glow (they were cut into squares).
+- Test Run: the custom color picker is a clean rainbow ring with a + in the middle.
+- Test Run: the feature comparison in Settings → What's here is up to date (Spaces, memory, huddles and debates, decks, the shop, voice mode, sharing and installing are all in Test Run now).
+
+## Nexus '28 4.2
+
+### 4.2.1 · 2026-11-26
+**Widgets stay put after sleep**
+
+- Fixed: desktop widgets moved and stretched after waking the computer. Nothing the system does while it sleeps or changes monitors is saved anymore, and on wake every widget goes back to its spot at its normal width.
+- Fixed: a widget could creep up a little when it opened (it measures itself twice while its font loads).
+- Fixed: the chat's ⋯ menu scrolls on small windows, and the export file types line up with their names.
+- Test Run: the settings and help buttons line up, and the web search setting reads cleanly.
+
+### 4.2.0 · 2026-11-26
+**Test Run grows up, share links and Apple Music**
+
+- Share a chat as a link from the Mac or Windows app, N28C or Test Run: a read-only copy anyone with the link can read. Stop any link in Settings → Profile → Shared links.
+- Jots go to Jots & Docs (Write is renamed). The Jot widget just saves them; open Jots & Docs to see, edit or turn one into a document.
+- Test Run: Spaces, memory you control ("remember that…"), @huddle and @debate, up to three study decks, your profile, Cirkts, daily quests and the shop.
+- Test Run: prompt starters by category, ⌘K / Ctrl+K and keyboard shortcuts, voice mode, a guided first run beside the chat, and cards that show what the app can do.
+- Test Run installs as an app, and there's a Chrome extension for the side panel. "Open in the app" brings the chat, its Space and your memory over with the same agent.
+- Connectors → Media: Apple Music and Now playing (Mac: Apple Music and Spotify; Windows: any app in the media controls). The Music widget shows them too.
+- Desktop widgets can move to another monitor, go to your main monitor when theirs is unplugged and come back when it returns.
+- Fixed: a widget that grows keeps its bottom where it is and the top moves, and the widgets stacked on it move with it.
+- Fixed: the Cite a source quest counts copying from the citation window, an @Cite card and N28C's Cite.
+- Anonymous usage replays help the Apoji Team find confusing parts (never what you type or who you are). Turn them off in Settings → General.
+- Terms 1.1: shared links and usage replays are in the privacy section.
+
+## Nexus '28 4.1
+
+### 4.1.0 · 2026-11-26
+**Quests, visitors and a livelier shop**
+
+- Daily quests: three small things to do each day, each paying Cirkts, plus a bonus for all three. They're in Stats, in N28C and on a desktop widget.
+- Profile visitors: see who looked at your profile this week (people who are invisible show up as "someone"), in your Profile, N28C and a widget.
+- Banners that move: Rain on glass, Star drift, Lava lamp, Synth sunset, Live aurora and Neon rain.
+- This month in the shop: limited frames, banners and effects that are only for sale during their month. Once you buy one it's yours to keep.
+- What each agent knows about you: open it from Settings → Agents to see your memories, your rules and your history with that agent, and forget anything.
+- Ask my Spaces: one question across every Shared Space you're in, from the Study panel, ⌘K or N28C. The answer says which Space each part came from.
+- New desktop widgets: Next up (the most urgent thing right now), Today's quests, Jot a note and Profile visitors.
+- Fixed: your own uploaded picture frame now goes on when you upload it, and once the Apoji Team approves it everyone sees it.
+- Fixed: when one widget changes size (like Spotify), the others no longer creep up the screen.
+
+## Nexus '28 4.0
+
+### 4.0.7 · 2026-11-25
+**Widgets that stay put**
+
+- Desktop widgets stay exactly where you put them, even at the far left edge of a Mac with Stage Manager or the Dock on the left. They used to be pushed back in every time Nexus opened.
+- Clicking Cirkts shop or Stats & achievements in your Profile goes straight there, without the bar flickering between them.
+- The Ember profile frame has bigger flames.
+- A profile you open scrolls instead of running off the window, its details are easier to read, and names stay readable on busy banner pictures.
+- Wrapped's Show and tell is centered, the Cirkts card doesn't break its line, and the action log's times no longer overlap the text on Windows.
+
+### 4.0.6 · 2026-11-24
+**Sets, make your own, see-through**
+
+- Sets in the Cirkts shop: nine matching looks (picture frame, profile frame, profile theme, effect, banner, name style, app theme and orb skin). Buy a set to get the pieces you don't have yet for 25% less, and put the whole thing on in one click.
+- The Ember profile frame is remade: a hot gradient ring, flames along the bottom and sparks drifting up. Plus new pieces so every set matches: Blossom, Aurora veil, Frozen and Falling petals.
+- Make your own (beta): build your own picture frame, profile frame and profile effect with your colors, shapes and motion, or upload your own picture for the Apoji Team to check.
+- Friends see more on your profile: member since, where you use Nexus, your favorite agent, chats, best streak, badges, friends you both know and Spaces you share.
+- Themes and the see-through window moved to Profile → Cirkts shop → App themes. The see-through slider is smooth now, with an on/off switch and a Frosted option that blurs what's behind.
+- Desktop widgets remember where you put them, even when the system doesn't report the move, and after a restart.
+- Smarter topics, Ask the map and Continue on my other computer are out of beta: everyone has them.
+
+### 4.0.5 · 2026-11-23
+**Profiles fixed**
+
+- Fixed: in the installed app, picture frames, profile frames, banners, themes and orb previews all showed up blank or broken (and the crown was huge). Everything on your profile and in the shop looks right again.
+- N28C: the boxes for adding friends, goals and reminders are dark like the rest of the app (they were plain white), and the reminder time picker is readable.
+- N28C: frame previews in the shop aren't cut off into squares anymore.
+- The Owner's crown sits in the top-left corner of the picture again.
+
+### 4.0.4 · 2026-11-24
+**Better frames, profile frames, your status everywhere, and a see-through window**
+
+- Picture frames are rebuilt: Neon flickers, Flame has real tongues of fire, Galaxy twinkles, Orbit has two moons, and more. Six new ones too: Storm, Overgrowth, Event horizon, Hex shield, 8-bit and Aurora.
+- Profile frames: decorations around your whole profile card, like Neon glow, HUD brackets, Gilded, Holographic and Live circuit.
+- Set your status (online, idle, do not disturb or invisible) from your profile or N28C. For the Apoji Team it's the same status in Apoji Admin.
+- A display name that friends see, separate from what Nexus calls you. Plus your own name color, one color or a fade.
+- Look anyone up from your profile, tap a name or picture in a Spaces chat, or tap a friend in N28C to see their whole profile.
+- Every app theme is in the shop now: the free ones, the ones you buy and the ones you made.
+- See-through: a slider in Settings → General lets you see what's behind the window, on Mac and Windows.
+- The name fonts now look right on every computer and phone (Pixel, Handwritten, Rounded and Display were falling back to plain fonts).
+- Models & keys is in the You section; Free chats left and Agents are on the Agents page.
+- The mind map window looks like Nexus now, desktop widgets remember where you put them and move up instead of getting cut off, and the Regenerate buttons under answers look right.
+
+### 4.0.3 · 2026-11-23
+**Better announcements**
+
+- Announcements from the Apoji Team can have a title, a style (good news, celebrate, heads up, critical) and a button, in Nexus on Mac and PC and in N28C.
+- Pinned announcements show first and stay until the team takes them down.
+- Announcements only show in the apps they're meant for.
+
+### 4.0.2 · 2026-11-23
+**Profile, your way: custom banners, your own colors, effects and more frames**
+
+- Profile is one clean page: your card, picture, name, status, pronouns and bio, with your account details right under it, then the Cirkts shop and your stats.
+- Make your profile yours, like Discord: upload your own banner image (GIFs work), pick your own two profile colors, and add a profile effect: Sparkles, Snowfall, Rain, Embers or Shooting stars.
+- Seven new frames (Gold ring, Frost, Petals, Heartbeat, Shadow, Galaxy, Chroma), plus new profile themes and banners.
+- The Gold crown frame is now only for the Owner. If you bought it, your Cirkts are back.
+- Desktop widgets are separate now: each one is its own little widget you can drag anywhere, and "Line them up again" puts them back in order.
+- Free chats left and Agents moved to Models & keys.
+
+### 4.0.1 · 2026-11-23
+**One page for you, Cirkts that work, clickable widgets and more themes**
+
+- Profile & account is one page now: your profile card, your account, the Cirkts shop and your stats and achievements, with jump buttons at the top. In N28C, the You tab works the same way, with the shop built in.
+- Fixed: People and the shop kept saying to sign in when you were signed in, and things you owned said "You don't own that yet".
+- Your profile lives on your Nexus account, so changes from N28C show on your computer and the other way around. Apoji Admin shows your picture and frame too.
+- Desktop widgets: you can tick goals, snooze reminders, type a question and use the buttons again (only the title row drags), and tall widget stacks no longer get cut off.
+- Twelve more themes: Lagoon, Sunflower, Lavender, Coffee, Midnight and Cherry for free, plus Cyberpunk, Vaporwave, Blood Moon, Emerald City, Royal and Toxic in the shop.
+- N28C: the read-aloud voice is a dropdown now.
+- Wrapped: the year calendar fits its card and lines up with the months, what your agents did is a tidy grid, and top @features aren't cut off.
+
+### 4.0.0 · 2026-11-22
+**Cirkts, profiles and friends, Spaces chat, and agents that watch videos**
+
+- Cirkts: points are now a currency you spend. Your points became your balance and skins you had stay yours. Spend them on profile frames, profile and app themes, name fonts and colors, banners and orb skins in Settings → Profile & Cirkts.
+- A new profile: your picture in a frame, your name in your own font and color, a banner, a bio and your streak. Friends, Spaces and other Apoji apps see it.
+- People: add friends by username, accept requests, see their profiles, block or report, and invite friends to your Shared Spaces (☰ → People).
+- Spaces chat: every Shared Space now has a real chat with replies, plus a People view, in the app and in N28C.
+- Agents can watch videos: attach a video and Nexus looks at stills from it and listens to what's said; paste a YouTube, Instagram, TikTok or other video link and it reads the transcript, caption and thumbnail.
+- Say just "Nexus" (no "Hey") to wake it, if you turn that on in Settings → Voice.
+- Write: formatting bar, preview, find and replace, word goals, version history, focus mode, templates, PDF export, and new tools (Longer, Simpler, Flow, Persuasive, Feedback, Summary, Outline, Title ideas).
+- Nexus Wrapped: your year as a calendar, what your agents did for you, what you showed them, when you show up, your word of the year, and a new look that plays like a story.
+- Desktop widgets you can use: tick goals, finish or snooze reminders, ask a question, start focus, review a flashcard, control Spotify and see the weather.
+- N28C: your weekly goals and reminders (tick, add, snooze), your profile, Cirkts and friends.
+- Four new orb skins: Ember, Crystal, Quasar and Glyph. A refresh button next to STANDBY, Clean up chats, and Apoji-wide search in ⌘K.
+- Fixed: the chat window was see-through on Windows, empty "(no reply)" answers, the \[\[conf:NN]] tag showing, Paragon not opening apps on the free key, announcement spacing, the top bar, the classic models list getting stuck open, choppy read-aloud on Mac, and Test Run's temporary chat box.
+
+## Nexus '28 3.13
+
+### 3.13.0 · 2026-11-21
+**Spotify, widgets everywhere, and a cleaner answer bar**
+
+- Spotify: connect your own account in Settings → Connectors and Paragon plays, queues, skips, sets the volume, says what's playing and makes playlists (it asks first).
+- More connectors: Linear, Asana, Jira & Confluence, Git, SQLite, Time zones and Step-by-step thinking in Add connector.
+- Chips for everything an agent does: searching, reading pages, your calendar, weather, Spotify, files and connectors, in the app, in N28C and (for what it can do) in Test Run.
+- A cleaner answer bar: Copy, thumbs up and down, and Redo on every answer, with everything else in a ⋯ menu. The thumbs show on every new chat again.
+- New answer widgets for every agent: timelines, side-by-side comparisons with a pick, and timers you start in the chat.
+- Desktop widgets (Settings → General): clock, streak, weekly goals, what's coming up, today's challenge and cards to review, floating on your desktop.
+- iPhone widgets redone: Overview, Goals, Streak and Agenda styles in every size, plus lock-screen widgets.
+- Four new orb skins: Tide, Vortex, Circuit and Solar.
+- Hey Nexus on Windows uses a new engine, Nexus speech, that checks short bursts of speech for the wake word. Windows' own recognition is still in Settings → Voice.
+- Fixed: meeting notes now hear the whole meeting, Watch & guide me works on the free key, backlinks find related chats, the copy buttons work again, and the chat menu lays out properly.
+- Second Look no longer "corrects" an agent for saying who it is.
+- Beta testers see replies from the Apoji Team on their test results, with a notification.
+
+## Nexus '28 3.12
+
+### 3.12.0 · 2026-11-20
+**Pins, reminders, Watch & guide me, and the user guide**
+
+- Watch & guide me: press the new ? button, say what you want to do, and Nexus looks at your screen every few seconds and tells you the next click, out loud.
+- Chat tools: pin a message to the top of a chat, summarize a chat, find words in it with ⌘F, and compare two agents' answers side by side.
+- Reminders from chat: say "remind me about this tomorrow at 9" and the chat comes back to the top with a notification (on your phone too). ☰ → Reminders lists them.
+- Weekly goals (☰ → Weekly goals, or "my goal this week is …"). Every agent knows them, so "plan my week" uses them.
+- Voice notes: record up to 5 minutes with the new button next to the microphone. The agent hears what you said, and you can play it back.
+- Memory per Space: in a Space, "remember that …" is only known to that Space's chats.
+- A confidence meter on answers, and one for "Hey Nexus" in Settings → Voice that shows how sure it was about what it heard.
+- Starter cards on new chats, and today's challenge leaves the new-chat screen once you finish it.
+- Share to Nexus from your iPhone's share sheet into a new Inbox (☰ → Inbox), and a home-screen widget with Scriptable. Set both up in N28C → You.
+- Test Run: try it as a guest (8 answers a day, chats cleared daily), and move Test Run chats into the app.
+- Offline queue: with no internet and no model on your computer, your message waits and sends itself when you're back online.
+- Accessibility settings (text size, less motion, more contrast, easier-to-read font, bigger focus rings) in Settings → General.
+- A "What's new" pop-up after each update, and the status page now lists known issues and bugs. When you report a problem that's already known, Nexus tells you and can let you know when it's fixed.
+- aARgon3 staff get the free tier like a Pro plan.
+- Fixes: Quick Chat can be moved while a chat is open, the Map buttons in N28C and Test Run look right, lessons pushed by the Apoji Team show in Settings → Training, and a Paragon key problem on the server now says so instead of looking like a dropped connection.
+- New: the Nexus '28 user guide, with pictures, for everything Nexus does (? → The user guide).
+
+## Nexus '28 3.11
+
+### 3.11.1 · 2026-11-20
+**Your rules, the crown, and Windows fixes**
+
+- Your own rules (Settings → Training) now reach every answer: they also ride along with each message you send, so agents stop forgetting them.
+- Points, achievements and Spaces sync between your computers: points go up a few seconds after they change, and Spaces travel with chat sync (Settings → Account).
+- Windows: "Hey Nexus" works when Windows' list of wake phrases can't be set up, and when it can't hear you Settings shows the real reason Windows gave.
+- Windows: the highlight orb shows the real reason it can't start instead of "#< CLIXML".
+- A dropped connection or an upstream timeout (like "terminated" or "Upstream idle timeout exceeded") is tried again by itself before you see an error.
+- The mind map button in N28C and Test Run is easier to spot.
+- The Owner's crown is gold again.
+
+### 3.11.0 · 2026-11-20
+**A new look, Paragon on your plan, and a guide built in**
+
+- A new Nexus '28 logo: a glowing hexagon with the N and three stars, on the app, the menu bar, N28C, Test Run and the website.
+- Paragon on the Nexus key: Pro plans get 10 Paragon tasks a day and Max plans get 25, no API key needed. Your own key still wins.
+- Settings → Subscription: each plan you own or were added to, its order and status, when it renews, the system config, the seats and the people in it.
+- Share your plan: invite people by username or email, up to your plan's seats. They accept in Nexus and get the plan's perks; you can remove them any time.
+- The Nexus guide: ask any agent how Nexus works ("where do I turn on Hey Nexus?") and it answers from the app itself, opens the right Settings page, or changes the setting for you after you OK it.
+- New models: when the Apoji Team releases a new model you get a pop-up about it, and it shows up in the agent menu with a NEW tag.
+- The mind map of your chats is in N28C (next to the chat search) and Test Run (next to Search chats) too.
+- Our own icons instead of emojis in Nexus, N28C, Test Run, the website and notifications.
+- See pricing on the website, and Get a key links in Settings open in your browser again (they didn't work on Windows).
+- Windows: "Hey Nexus" uses Windows speech in a mode that answers reliably, switches to the older speech engine if it stops answering, and Settings → Voice shows what it last heard. Copy diagnostics puts a report on your clipboard to send us.
+
+## Nexus '28 3.10
+
+### 3.10.0 · 2026-11-19
+**Help train Nexus, a graph view, backlinks and Terms**
+
+- 🧠 Everyone can now help train Nexus: share your chats (personal details removed) from the new Settings → Training page and get +100 points and the Trainer achievement. Beta testers always share.
+- 📚 When the Apoji Team pushes new lessons you get a notification, answers that use one show a 📚 chip, and Settings → Training lists what Nexus learned.
+- ✍ Your own rules: tell every agent how you like answers, like “Always use metric” (Settings → Training).
+- ◉ The mind map has a Graph view like Obsidian: dots you can drag that show what's connected. Right-click a branch to make a study deck from it.
+- 🔗 Backlinks: ⋯ → Backlinks shows which chats link to this one and which chats are about the same things.
+- 🎙 Settings → Voice shows how many Nexus speech minutes you have left today.
+- ✅ Second Look, Branch a chat, Incognito, smart clipboard chips and the key spend tracker are out of beta, for everyone.
+- 🧪 In beta: Ask the map, Smarter topics, and Continue on my other computer.
+- 📜 Terms & Conditions are in Settings → Terms and on the website.
+
+## Nexus '28 3.9
+
+### 3.9.1 · 2026-11-19
+**The mind map, Notion style**
+
+- 🗺 The mind map of your chats is now a tidy mind map like Notion's: "Your chats" in the middle, your Spaces and topics branching left and right, and your chats at the ends. Fold any branch, Expand all or Collapse all, search, zoom, and click a chat to open it.
+
+### 3.9.0 · 2026-11-19
+**A mind map of your chats, stats on every computer, and Nexus speech**
+
+- 🗺 Mind map of your chats: ☰ → Mind map (or ⌘K) opens a window showing every chat, joined by Space and by what they're about. Search it, focus on a Space or topic, and click a chat to open it.
+- 🏆 Points, achievements and the daily challenge now add up across your Mac and your PC when you're signed in.
+- 🎙 Nexus speech: dictation and Hey Nexus on Windows can use Nexus's own speech-to-text, so no key is needed. Windows also listens for “Hey Nexus” with a newer, more accurate recognizer.
+- 🗣 Voice replies and Read aloud on Windows talk about Windows voices instead of Siri and macOS.
+- 📱 N28C: the Mac tab is now a Computer tab (it says Mac or PC), with a quick switcher between your computers and an Automatic toggle.
+- 🧠 Nexus learns from answers the Apoji Team has reviewed: every agent checks those lessons before it answers.
+
+## Nexus '28 3.8
+
+### 3.8.0 · 2026-11-19
+**Keep awake that tells the truth, better Windows voice, and helping train Nexus**
+
+- ☕ Keep awake, rebuilt: pick Off, Awake, or Awake + screen on, keep it on for a set time, choose when to stop on battery, and see what's really keeping your computer awake (with a Reset button if something gets stuck).
+- 🎙 Windows voice: a microphone test in Settings → Voice, clearer messages, and Groq Whisper (free key) for much more accurate dictation.
+- ✨ Windows highlight orb: works without the low-level mouse hook that security software was blocking, and says why if it can't start.
+- 🔎 N28C shows what an answer searched and read, like Test Run.
+- 🐞 Bug reports can include screenshots (or a one-click screenshot of Nexus), and bugs and feature ideas are kept apart.
+- 🧠 Beta testers now share their chats (personal details removed, never incognito) to help train Nexus models. Rate answers with 👍 / 👎 or write a better one, and delete what you shared any time in Settings → Beta.
+- 🧪 Beta testers get a "Needs testing" checklist in Settings → Beta and in Test Run.
+- 🔧 Fixes: settings search clears its suggestions, the Home page install steps, and a temporary password from the Apoji Team now asks you to pick your own.
+
+## Nexus '28 3.7
+
+### 3.7.0 · 2026-11-18
+**Web search that works, Mac and PC together, and five new beta features**
+
+- 🌐 Web search works again on Mac, PC and in Test Run: when one search engine says no, Nexus tries the next. Test Run now shows chips for what it searched and which pages it read.
+- 🔁 Chat sync: turn it on in Settings → Account and the same chats show up on your Mac and your PC.
+- 🔑 Move to another computer can now bring your API keys and connector passwords too, locked with a passcode you pick.
+- 📱 N28C works with a Mac and a PC: it uses whichever one is on, or the one you pick (tap the status at the top).
+- 🧪 In beta: Second Look (a second agent double-checks quick answers), Branch a chat, Incognito chats, smart clipboard chips in Quick Chat, and a key spend tracker. Rate them with one tap from the ⋯ menu → Beta feedback.
+- 🧪 Test Run: the Apoji Team has no daily limits, and Incognito, Branch, Second Look and the key spend tracker are in its beta too.
+
+## Nexus '28 3.6
+
+### 3.6.0 · 2026-11-18
+**A guided tour, a better Windows app, and moving to a new computer**
+
+- ✦ A new guided tour: after a quick setup, a spotlight walks you through every part of Nexus (take it again from ⌘K → Take the tour).
+- 🔁 Move to another computer: Settings → General. Upload from your Mac, then copy it onto your PC (or the other way round): chats, Spaces, study decks, memory, docs, routines, stats and settings come with you.
+- 🪟 Windows: clicking the tray icon opens Nexus every time, it shows in the taskbar while open, notifications work, dictation keeps your last words, and the highlight orb is here too.
+- ⬆ Windows updates itself: new versions download in the background and install when you restart Nexus.
+- 🌐 Test Run: the first web search after a while no longer fails.
+
+## Nexus '28 3.5
+
+### 3.5.0 · 2026-11-18
+**Nexus '28 for Windows**
+
+- 🪟 Nexus '28 now runs on Windows 10 and 11. Download Nexus-28-Setup from the release: the whole crew, Quick Chat, Quick Ask, Explain this, Watch a window, missions, routines, study, N28C and more, in your system tray.
+- 🎙 On Windows, voice, "Hey Nexus" and meeting notes use Windows' own speech recognition, reading aloud uses Windows voices, and text in screenshots and PDFs is read on your PC.
+- 🖥 Paragon on Windows opens apps, files and links, sets the volume, switches dark mode, controls whatever is playing, sets timers and finds files with Windows Search. Calendar and reminders use Outlook if you have it.
+- ⏰ Routines can run when you join Wi-Fi, connect headphones or open an app on Windows too.
+- 🎨 Test Run: pick any accent color, not just the six presets.
+
+## Nexus '28 3.4
+
+### 3.4.1 · 2026-11-18
+**Pictures and profiles in Test Run, and fixes**
+
+- 🖼 Test Run: add pictures to your messages with 📎, or paste or drop them in, and ask about them.
+- 📈 Test Run: 200 free answers a day (up from 100).
+- 👤 Test Run: change your picture, name, username, email and password in Settings → Account. Your profile shows at the bottom of the sidebar.
+- 👑 The Owner's crown now shows on the top-left of their picture (it was hidden on photos).
+- 🛠 When an agent or an @feature is down for maintenance, Nexus now tells you instead of quietly leaving it out (Mac, N28C and Test Run).
+- 🧹 Long chat titles no longer stretch past the Test Run sidebar.
+
+### 3.4.0 · 2026-11-18
+**Real screen dimming, settings search, a bigger Wrapped, and Test Run**
+
+- 🧪 No Mac? Nexus '28 Test Run is Nexus in your browser: Flash, Lyte and Neodela with their @features, web search, quizzes and flashcards, and saved chats. Share it with friends: apojidelegraphics.github.io/Nexus-28/try
+- 🌙 Dimming now lowers your screen's real brightness (and puts it back exactly when you return). Nexus checks your screens when it starts; “Try it” shows you right away.
+- 🔎 Search Settings: type what you're looking for (or press ⌘F) and jump straight to it.
+- 🎁 Nexus Wrapped has more to show: your first message of the year, your biggest day, words Nexus wrote for you, your crew, month-by-month, and a poster to save and share.
+- 📤 Settings → Phone shows exactly what your Mac sends to N28C.
+- 👑 The Owner's profile picture now wears a crown.
+
+## Nexus '28 3.3
+
+### 3.3.2 · 2026-11-17
+**Edit your messages, delete chats on N28C, dim slider**
+
+- ✎ Edit any message you sent: Save, or Save & ask again for a new answer. Or delete it along with its answer. On your Mac (hover a message, or double-click it) and on N28C (tap your message).
+- 🗑 Delete a chat from N28C, just like on your Mac (the ⋯ next to it).
+- 🌙 A slider for how dim the screen gets when you step away: from 0% (dark) through 55% to None.
+- ☕ The keep-awake switches in Settings → Phone work every time now, not just on the first click.
+
+### 3.3.1 · 2026-11-17
+**Lid-closed mode fix**
+
+- 💻 Lid-closed mode can't get stuck on anymore. It switches off as soon as Nexus closes, even if Nexus quits unexpectedly, and any earlier leftover is cleaned up the next time Nexus opens.
+- 🔒 Closing the lid always locks your Mac, even with “Keep the screen on” turned on.
+
+### 3.3.0 · 2026-11-17
+**Stay awake on battery, Agent Task results, sharper orbs**
+
+- ☕ Keep this Mac awake now works on battery too (it lets go below 20%), and so does lid-closed mode. Turn on “Only while plugged in” if you'd rather it didn't.
+- 🌙 “Keep the screen on” now dims the screen after a while away (1 to 20 minutes, your pick). Touch anything and it's back.
+- ✅ Agent Tasks end with a result: Verifying, then Success or Failed. Close the box with ✕, or let it fade away by itself.
+- 🌐 The Hologram orb takes on your agent's color.
+- 🔆 Orbs look right at small sizes on N28C.
+- ☰ The actions menu is solid now, so the chat behind it doesn't show through.
+- 🍎 Scripts are checked before you're asked to approve them, so fewer broken ones reach you.
+
+## Nexus '28 3.2
+
+### 3.2.0 · 2026-11-17
+**Keep your Mac awake, chat offline, new orb skin**
+
+- ☕ Keep this Mac awake for N28C (Settings → Phone), for everyone. Optional lid-closed mode: close the lid while plugged in and your Mac keeps answering your phone, screen off and still locked.
+- 📴 Offline mode: with no internet, chats switch to a model on your Mac (Ollama, LM Studio or Apple's on-device model) and an OFFLINE chip says so.
+- 🌐 New Hologram orb skin, and Overlord is now a skin anyone can earn.
+- ⌨ The classic Agent Task code stream is back: type Nex—plexiagent{lentintity_findAgent}\sudo.cloudgather.TASK[00:05:00].
+- 🎙 Quick Ask's orb matches the agent you're talking to.
+- ▶ The demo page starts with Paragon.
+
+## Nexus '28 3.1
+
+### 3.1.0 · 2026-11-16
+**Ask for access, un-redeem, and every provider in one place**
+
+- 🔑 Request access: ask the Apoji Team for an early feature, beta testing or anything else from Settings → Account (or N28C → You). If they say yes, it turns on by itself.
+- 🧾 Redeemed orders show the system they came with, and you can un-redeem one.
+- 🔌 New connectors: Slack, Brave Search, Web fetch, Knowledge graph memory, Google Maps and Stripe.
+- 🌐 Every AI provider is listed in Settings → Providers (nothing hidden under More), plus Hugging Face and NVIDIA NIM.
+- 🗣 Read-along waits for the voice: the highlight starts on the first word you actually hear and follows the real audio.
+- 📮 Feedback sent by GitHub or email also reaches the Apoji Team's inbox, even when you're not signed in.
+- 🔧 The Free Nexus key card and Activity log no longer spill off the side of Settings.
+- ◆ Apoji Delegraphics branding in About, Settings and N28C.
+
+## Nexus '28 3.0
+
+### 3.0.1 · 2026-11-16
+**Small fixes**
+
+- 🔧 Clearer messages when a feature is paused by the Nexus team, with when it's back.
+- ✉ Release-note emails can now go out by themselves when a new version is published.
+
+### 3.0.0 · 2026-11-16
+**Nexus '28 3.0: your phone keeps up**
+
+- 📱 N28C shows when your Mac is answering a chat (typing dots in the chat and the chat list).
+- 📱 N28C answers get the same buttons as the Mac: Copy, Share, flip between versions, and ↻ Redo.
+- 🔐 Settings → Permissions, a Settings sidebar, fading Quick Chat and highlight orb, and typing dots for background answers (from 2.10).
+- 🐛 Fixed: the reply being written showed up in other chats when you switched while it was answering.
+- 🐛 Fixed: long lines (errors, links) could push Settings pages and activity cards wider than the window.
+- 🗒 Apple Notes searches are much faster, and if macOS hasn't allowed Nexus to use an app yet, Nexus says exactly where to allow it.
+
+## Nexus '28 2.10
+
+### 2.10.0 · 2026-11-16
+**A Permissions page, easier Settings and smoother windows**
+
+- 🔐 Settings → Permissions: every macOS permission Nexus uses in one place, what it's for, whether it's allowed, and a button to ask or jump straight to the right page of System Settings.
+- 🗂 Settings has a sidebar now, grouped into You, AI, Mac & phone, and App.
+- 🧠 Paragon can use every agent's @features.
+- ✨ The highlight orb and Quick Chat fade in and out.
+- 💬 Chats being answered in the background (from your phone, a routine, a mission or a Shared Space) show typing dots in the chat list.
+- 📱 N28C: a Send to Mac button, plus Ask Nexus, Summarize, Open the link and Copy it.
+
+## Nexus '28 2.9
+
+### 2.9.0 · 2026-11-16
+**Edit your account from your phone, and a tidier Quick Chat**
+
+- 👤 N28C → You → Edit account: change your name, username and picture, change your email or password, or delete your account.
+- 📱 N28C fills the whole screen when it's on your Home Screen (no more empty strip under the tabs), and messages pop up at the top so they never cover what you're typing.
+- 💬 Quick Chat always shows which chat you're typing to, whichever agent you pick.
+
+## Nexus '28 2.8
+
+### 2.8.0 · 2026-11-15
+**Bug fixes all over**
+
+- 🎙 Quick Ask: when speech-to-text hears nothing, Nexus now tells you why (Dictation off, a silent microphone, or recognition not returning words) instead of quietly giving up. The highlight orb's watcher moved off the thread speech uses.
+- ✦ The highlight orb only wakes up Chrome and Electron apps' accessibility when it has to, so it's lighter on them.
+- 🧩 Fixed: the Gauntlet card could fail to show, and one broken interactive card no longer hides the rest of an answer.
+- 📱 Fixed: new Shared Space posts didn't reach your phone as notifications.
+- 📚 Fixed: tapping the “Study slot” notification now opens Study.
+- ✍️ Write: the editor fills the whole panel again.
+- 🗂 Very old chats saved without a date are grouped under “Older” instead of “December 1969”.
+
+## Nexus '28 2.7
+
+### 2.7.2 · 2026-11-15
+**Highlight orb fix**
+
+- ✦ Fixed: the highlight orb could stop appearing after it hid once. It now shows every time you highlight text.
+- 🩺 Settings → Personal shows what the orb last saw (and which apps don't share highlighted text), plus a “Show it now” button to preview it.
+
+### 2.7.1 · 2026-11-15
+**Stability: the highlight orb and a tidier Nexus**
+
+- ✦ The orb now appears when you highlight text in any app (no copying needed), just above your selection. It uses your own orb skin and agent color, and has a new Copy button. It never reads your clipboard or password fields.
+- 🚫 Don't want the orb in an app? Right-click its ✕ to turn it off there. Manage the list in Settings → Personal.
+- 🪟 Nexus fits better in small windows: no more overlapping sidebar, wrapped titles or cut-off buttons.
+- ☰ The bottom-bar menu closes when you open Settings, the agent menu or press Escape.
+- 🔒 Your memory is never used in Shared Space answers your friends can see.
+- 📊 Peeking at your weekly recap early no longer skips Sunday's.
+- 🏁 Group challenges count study days in your time zone, and the challenge cards in N28C look right.
+
+### 2.7.0 · 2026-11-15
+**Memory you control, the clipboard orb, group challenges and a weekly recap**
+
+- 🧠 Memory you control: say “remember that…” or tap Remember on a suggestion, and every agent knows it. See, edit or delete each memory in Settings → Personal.
+- ✦ Clipboard orb: copy some text and a small orb appears with Explain, Summarize, Translate, Remember and Send to phone. Turn it off in Settings → Personal.
+- 🗂 Auto-sorted Spaces: new chats file themselves into the Space they belong to (only when it's a clear match). Optional, in Settings → Personal.
+- 📊 Weekly recap: every Sunday evening, a summary of your week (chats, agents, topics, study, achievements) lands in Routines.
+- ⤴ Share sheet: share any answer to Messages, Mail or Notes, and send text into Nexus from other apps with the nexus28:// link (an Apple Shortcut recipe is in Settings).
+- 🏁 Group challenges in Shared Spaces: review 300 cards together, everyone studies 5 days, or log focus minutes as a team, with a live leaderboard. Works in N28C too.
+- ✉ Release notes by email (opt in under Settings → Personal or N28C → You) and an RSS feed.
+- 💿 A new installer: drag Nexus '28 onto Applications.
+
+## Nexus '28 2.6
+
+### 2.6.0 · 2026-11-15
+**Eight new AI providers, Rollback and a tidier bottom bar**
+
+- 🔌 New providers: Groq, Mistral, xAI (Grok), Together AI, Fireworks, Cerebras, Perplexity and Cohere. Add a key in Settings → Models & keys (each has a “Get a key” link) and pick it for any agent.
+- ↶ Rollback: every change an agent makes on your Mac is written down, and calendar events, reminders, the volume, dark mode and the clipboard can be undone with one click (Settings → Activity log).
+- ☰ The bottom bar's buttons (Mission, Huddle, Debate, Watch, Write, Notes, Routines, Focus, Study) now live in one menu. The focus timer still shows while it runs, and the menu shows how many flashcards are due.
+
+## Nexus '28 2.5
+
+### 2.5.0 · 2026-11-15
+**A public status page**
+
+- ● Is Nexus down? Check the new status page: accounts, AI agents, the Mac app, N28C and Shared Spaces, with live incidents and 90 days of history. In the app: Help → Nexus Status; in N28C: You tab.
+- 🛠 Maintenance shows up there automatically, with what's down and when it's back.
+
+## Nexus '28 2.4
+
+### 2.4.1 · 2026-11-15
+**Fixes**
+
+- 🧩 Interactive answers (quizzes, flashcards, checklists and more) now show as widgets even when the AI labels them the wrong way, instead of raw code.
+- ⌘ Small polish in the agent menu and Settings → Agents.
+
+### 2.4.0 · 2026-11-15
+**Flashcards offline and 2-minute bursts**
+
+- 📴 Offline flashcards: N28C keeps your decks on your phone. Review on a plane or in a dead zone, and your answers sync to your Mac when you're back online.
+- ⚡ Study in short bursts: 5 cards in 2 minutes, on your Mac (Study → 2-min burst) and in N28C. Due cards first, then the ones you know least.
+- 🛡 Behind the scenes: groundwork for what's next.
+
+## Nexus '28 2.3
+
+### 2.3.1 · 2026-11-14
+**N28C straight to your Mac**
+
+- ⚡ Direct connection: with Tailscale on your Mac and phone, N28C talks straight to your Mac. Answers start right away and your questions, photos and answers skip the cloud. Turn it on in Settings → Phone.
+- 🔒 Photos you send from your phone over a direct connection go straight to your Mac too.
+- ↩︎ Not on Tailscale? N28C keeps working through your Nexus account like before.
+
+### 2.3.0 · 2026-11-14
+**Messages from the Nexus team**
+
+- 📡 When the Nexus team has something to tell you (a new version, a fix, a heads-up), it pops up once as a Mac notification and on your phone, with a banner you can dismiss.
+- 📱 N28C shows them too, live, with a link when there's more to read.
+- ⬆ If you're on an older version you'll get a friendly nudge to update.
+
+## Nexus '28 2.2
+
+### 2.2.0 · 2026-11-14
+**Feedback replies, profile pictures and real maintenance**
+
+- 📮 Feedback goes straight to the Nexus team now, and you see their replies in Settings → General (and in N28C's You tab), with a notification when they answer.
+- 🖼 Profile pictures: add one in Settings → Account or in N28C. It shows in the app, on your phone and to the team.
+- 🛠 Maintenance actually works: when something's down, the app and N28C say what, why and when it's back, and pause just that part.
+- ⚑ Report posts in Shared Spaces and shared agents that break the rules, from the Mac or your phone.
+- 📣 Announcements and maintenance notices show up in N28C too, instantly.
+
+## Nexus '28 2.1
+
+### 2.1.0 · 2026-11-14
+**Build your own agents, Projects, Write and Meeting notes**
+
+- 🛠 Agent Builder: make your own agent with a name, @handle, color, instructions, @features and voice. Share it with a 6-letter code.
+- 📁 Projects: turn a Space into a project for a class or goal. Its goal, notes, files, decks and sources travel with every chat inside it.
+- ⚑ Mission chains: Research → Outline → Draft. When a step finishes, the next one starts with the report handed over.
+- ✎ Write mode: a document beside an agent that suggests edits you accept or skip one by one. Export to Word.
+- 🎙 Meeting notes: record a class or call, watch the transcript build, then get a summary, decisions and action items for Reminders.
+- ◷ Focus timer: Pomodoro blocks, an amber countdown orb, notifications held until your break, and points for every block.
+- 📅 Calendar-aware study: give a deck a test date for a cram plan, plus study reminders in the free time between your events.
+- 📷 N28C: scan your notes into a flashcard deck, follow missions live, and race friends in live study sessions with a leaderboard.
+- ⚡ Faster: N28C updates instantly (realtime) and your Mac answers your phone quicker while it's open.
+- 🌐 New pages: this What's new page and a hands-on demo.
+
+## Nexus '28 2.0
+
+### 2.0.0 · 2026-11-14
+**Nexus 2.0**
+
+- A tidier bottom bar: Mission, Huddle, Debate, Watch, Routines and Study are one click away.
+- Routines got their own panel, and Settings are reorganized.
+- Sign up to be a beta tester right from Settings → Account.
+- N28C can start huddles, debates and citations, and switch routines on or off.
+- A new website with a landing page.
+
+## Nexus '28 1.9
+
+### 1.9.1 · 2026-11-14
+**Your Mac's voice on your phone**
+
+- N28C reads answers aloud in your Mac's voice (ElevenLabs, OpenAI or a macOS voice).
+- A compact composer and an orb that takes your agent's color.
+- The app icon refreshes after updates.
+
+### 1.9.0 · 2026-11-14
+**N28C for everyone**
+
+- The phone app is out of beta: Settings → Phone.
+- Shared Spaces on the Mac, and Send to phone from any answer.
+- A new macOS 26 app icon that tints like the built-in apps.
+- Admins can unlock every orb skin.
+
+## Nexus '28 1.8
+
+### 1.8.0 · 2026-11-14
+**N28C, the phone app**
+
+- Notifications for answers, missions, routines and friends' posts, plus a study reminder and streak-saver.
+- Send to Mac, a clipboard bridge, missions from your phone and talk mode.
+- Homework photos, interactive answers, pinned chats, cram mode and Shared Spaces.
+- A new orb skin: Overlord.
+
+## Nexus '28 1.7
+
+### 1.7.0
+**School, fun and beta**
+
+- Homework helper with hints first, and a citation helper (MLA, APA, Chicago).
+- Daily challenges, orb skins you unlock with points, and Nexus Wrapped.
+- A beta channel: testers get features and updates first.
+- The first version of the phone companion.
+
+## Nexus '28 1.6
+
+### 1.6.0
+**Routines, missions and study**
+
+- Flashcard decks with spaced repetition and practice quizzes.
+- Mission templates and shareable mission reports (PDF / Word).
+- Evening Wrap-up and routines that run when an app opens.
+
+## Nexus '28 1.5
+
+### 1.5.0
+**Agents together**
+
+- Huddles and debates between agents.
+- @features that do things: quizzes, flashcards, checklists, charts and more.
+- Themes and a theme editor.
+
+## Nexus '28 1.4
+
+### 1.4.0
+**Your Mac**
+
+- Explain this: ask about selected text in any app.
+- Clipboard history and app actions.
+- Watch mode: get told when something happens in a window.
+
+## Nexus '28 1.0
+
+### 1.0.0
+**Hello, Nexus**
+
+- Flash, Lyte, Neodela and Paragon in your menu bar.
+- Voice with Quick Ask, connectors, routines, Morning Brief and missions.
+- A free Nexus key so anyone can start chatting.
+
+---
+<sub>Nexus '28 4.8.4 · Apoji Delegraphics · This page is made from the app itself and updated with every release.</sub>
